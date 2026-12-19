@@ -18,6 +18,6 @@ class start_seq extends uvm_test;
 	    `uvm_info("ID2","UVM_MEDIUM",UVM_MEDIUM);
 	    `uvm_info("ID3","UVM_HIGH",UVM_HIGH);
 	    `uvm_info("ID4","UVM_FULL",UVM_FULL);
-	    `uvm_info("ID5","UVM_DEBUG",UVM_DEBUG)
+		`uvm_info("ID5","UVM_DEBUG",UVM_DEBUG)      //FULL AND DEBUG  NOT PRINTED BECAUSE I GIVEN VERBOSITY IS UVM_HIGH
 	endfunction
 endclass	
