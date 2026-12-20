@@ -1,0 +1,453 @@
+# vsim -novopt -suppress 12110 top -l phase.log -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi "+UVM_VERBOSITY=UVM_DEBUG" "+UVM_PHASE_TRACE" 
+# Start time: 11:42:54 on Dec 20,2026
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_17832\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_PHASE_TRACE/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_PHASE_TRACE/work.tb_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_PHASE_TRACE/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.tb_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_17832\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_17832\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO c:/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] common (UVM_PHASE_DOMAIN) ADD_PHASE: phase=build (UVM_PHASE_IMP, inst_id=33) with_phase=null after_phase=null before_phase=common_end new_node=build inst_id=34 begin_node=build end_node=build
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] common (UVM_PHASE_DOMAIN) ADD_PHASE: phase=connect (UVM_PHASE_IMP, inst_id=38) with_phase=null after_phase=null before_phase=common_end new_node=connect inst_id=39 begin_node=connect end_node=connect
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] common (UVM_PHASE_DOMAIN) ADD_PHASE: phase=end_of_elaboration (UVM_PHASE_IMP, inst_id=43) with_phase=null after_phase=null before_phase=common_end new_node=end_of_elaboration inst_id=44 begin_node=end_of_elaboration end_node=end_of_elaboration
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] common (UVM_PHASE_DOMAIN) ADD_PHASE: phase=start_of_simulation (UVM_PHASE_IMP, inst_id=48) with_phase=null after_phase=null before_phase=common_end new_node=start_of_simulation inst_id=49 begin_node=start_of_simulation end_node=start_of_simulation
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] common (UVM_PHASE_DOMAIN) ADD_PHASE: phase=run (UVM_PHASE_IMP, inst_id=53) with_phase=null after_phase=null before_phase=common_end new_node=run inst_id=54 begin_node=run end_node=run
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] common (UVM_PHASE_DOMAIN) ADD_PHASE: phase=extract (UVM_PHASE_IMP, inst_id=64) with_phase=null after_phase=null before_phase=common_end new_node=extract inst_id=65 begin_node=extract end_node=extract
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] common (UVM_PHASE_DOMAIN) ADD_PHASE: phase=check (UVM_PHASE_IMP, inst_id=69) with_phase=null after_phase=null before_phase=common_end new_node=check inst_id=70 begin_node=check end_node=check
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] common (UVM_PHASE_DOMAIN) ADD_PHASE: phase=report (UVM_PHASE_IMP, inst_id=74) with_phase=null after_phase=null before_phase=common_end new_node=report inst_id=75 begin_node=report end_node=report
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] common (UVM_PHASE_DOMAIN) ADD_PHASE: phase=final (UVM_PHASE_IMP, inst_id=79) with_phase=null after_phase=null before_phase=common_end new_node=final inst_id=80 begin_node=final end_node=final
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] uvm_sched (UVM_PHASE_SCHEDULE) ADD_PHASE: phase=pre_reset (UVM_PHASE_IMP, inst_id=88) with_phase=null after_phase=null before_phase=uvm_sched_end new_node=pre_reset inst_id=89 begin_node=pre_reset end_node=pre_reset
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] uvm_sched (UVM_PHASE_SCHEDULE) ADD_PHASE: phase=reset (UVM_PHASE_IMP, inst_id=99) with_phase=null after_phase=null before_phase=uvm_sched_end new_node=reset inst_id=100 begin_node=reset end_node=reset
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] uvm_sched (UVM_PHASE_SCHEDULE) ADD_PHASE: phase=post_reset (UVM_PHASE_IMP, inst_id=110) with_phase=null after_phase=null before_phase=uvm_sched_end new_node=post_reset inst_id=111 begin_node=post_reset end_node=post_reset
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] uvm_sched (UVM_PHASE_SCHEDULE) ADD_PHASE: phase=pre_configure (UVM_PHASE_IMP, inst_id=121) with_phase=null after_phase=null before_phase=uvm_sched_end new_node=pre_configure inst_id=122 begin_node=pre_configure end_node=pre_configure
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] uvm_sched (UVM_PHASE_SCHEDULE) ADD_PHASE: phase=configure (UVM_PHASE_IMP, inst_id=132) with_phase=null after_phase=null before_phase=uvm_sched_end new_node=configure inst_id=133 begin_node=configure end_node=configure
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] uvm_sched (UVM_PHASE_SCHEDULE) ADD_PHASE: phase=post_configure (UVM_PHASE_IMP, inst_id=143) with_phase=null after_phase=null before_phase=uvm_sched_end new_node=post_configure inst_id=144 begin_node=post_configure end_node=post_configure
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] uvm_sched (UVM_PHASE_SCHEDULE) ADD_PHASE: phase=pre_main (UVM_PHASE_IMP, inst_id=154) with_phase=null after_phase=null before_phase=uvm_sched_end new_node=pre_main inst_id=155 begin_node=pre_main end_node=pre_main
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] uvm_sched (UVM_PHASE_SCHEDULE) ADD_PHASE: phase=main (UVM_PHASE_IMP, inst_id=165) with_phase=null after_phase=null before_phase=uvm_sched_end new_node=main inst_id=166 begin_node=main end_node=main
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] uvm_sched (UVM_PHASE_SCHEDULE) ADD_PHASE: phase=post_main (UVM_PHASE_IMP, inst_id=176) with_phase=null after_phase=null before_phase=uvm_sched_end new_node=post_main inst_id=177 begin_node=post_main end_node=post_main
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] uvm_sched (UVM_PHASE_SCHEDULE) ADD_PHASE: phase=pre_shutdown (UVM_PHASE_IMP, inst_id=187) with_phase=null after_phase=null before_phase=uvm_sched_end new_node=pre_shutdown inst_id=188 begin_node=pre_shutdown end_node=pre_shutdown
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] uvm_sched (UVM_PHASE_SCHEDULE) ADD_PHASE: phase=shutdown (UVM_PHASE_IMP, inst_id=198) with_phase=null after_phase=null before_phase=uvm_sched_end new_node=shutdown inst_id=199 begin_node=shutdown end_node=shutdown
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] uvm_sched (UVM_PHASE_SCHEDULE) ADD_PHASE: phase=post_shutdown (UVM_PHASE_IMP, inst_id=209) with_phase=null after_phase=null before_phase=uvm_sched_end new_node=post_shutdown inst_id=210 begin_node=post_shutdown end_node=post_shutdown
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] uvm (UVM_PHASE_DOMAIN) ADD_PHASE: phase=uvm.uvm_sched (UVM_PHASE_SCHEDULE, inst_id=86) with_phase=null after_phase=null before_phase=uvm_end new_node=null begin_node=uvm_sched end_node=uvm_sched_end
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(914) @ 0: reporter [PH/TRC/ADD_PH] common (UVM_PHASE_DOMAIN) ADD_PHASE: phase=uvm (UVM_PHASE_DOMAIN, inst_id=84) with_phase=run after_phase=null before_phase=null new_node=null begin_node=uvm end_node=uvm_end
+# UVM_INFO @ 0: reporter [RNTST] Running test base_test...
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'common' (id=31) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'common' (id=31) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'common.build' (id=34) Scheduled from phase common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'common.build' (id=34) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_topdown_phase.svh(60) @ 0: reporter [PH_TRACE] topdown-phase phase=build state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_topdown_phase.svh(60) @ 0: reporter [PH_TRACE] topdown-phase phase=build state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_topdown_phase.svh(60) @ 0: reporter [PH_TRACE] topdown-phase phase=build state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_topdown_phase.svh(60) @ 0: reporter [PH_TRACE] topdown-phase phase=build state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO base_test.sv(6) @ 0: uvm_test_top [build] 1
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1793) @ 0: reporter [PH/TRC/WAIT_PRED_OF_SUCC] Phase 'common.build' (id=34) *** No pred to succ other than myself, so ending phase ***
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 0: reporter [PH_END] Phase 'common.build' (id=34) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_topdown_phase.svh(60) @ 0: reporter [PH_TRACE] topdown-phase phase=build state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_topdown_phase.svh(60) @ 0: reporter [PH_TRACE] topdown-phase phase=build state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'common.build' (id=34) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'common.connect' (id=39) Scheduled from phase common.build
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'common.connect' (id=39) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=connect state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=connect state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=connect state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO base_test.sv(11) @ 0: uvm_test_top [connect] 2
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=connect state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1793) @ 0: reporter [PH/TRC/WAIT_PRED_OF_SUCC] Phase 'common.connect' (id=39) *** No pred to succ other than myself, so ending phase ***
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 0: reporter [PH_END] Phase 'common.connect' (id=39) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=connect state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=connect state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'common.connect' (id=39) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'common.end_of_elaboration' (id=44) Scheduled from phase common.connect
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'common.end_of_elaboration' (id=44) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=end_of_elaboration state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=end_of_elaboration state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=end_of_elaboration state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO base_test.sv(16) @ 0: uvm_test_top [end_of_elaboration] 3
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=end_of_elaboration state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1793) @ 0: reporter [PH/TRC/WAIT_PRED_OF_SUCC] Phase 'common.end_of_elaboration' (id=44) *** No pred to succ other than myself, so ending phase ***
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 0: reporter [PH_END] Phase 'common.end_of_elaboration' (id=44) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=end_of_elaboration state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=end_of_elaboration state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'common.end_of_elaboration' (id=44) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'common.start_of_simulation' (id=49) Scheduled from phase common.end_of_elaboration
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'common.start_of_simulation' (id=49) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=start_of_simulation state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=start_of_simulation state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=start_of_simulation state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO base_test.sv(21) @ 0: uvm_test_top [start_of_simulation] 4
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=start_of_simulation state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1793) @ 0: reporter [PH/TRC/WAIT_PRED_OF_SUCC] Phase 'common.start_of_simulation' (id=49) *** No pred to succ other than myself, so ending phase ***
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 0: reporter [PH_END] Phase 'common.start_of_simulation' (id=49) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=start_of_simulation state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 0: reporter [PH_TRACE] bottomup-phase phase=start_of_simulation state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'common.start_of_simulation' (id=49) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm' (id=84) Scheduled from phase common.start_of_simulation
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'uvm' (id=84) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'common.run' (id=54) Scheduled from phase common.start_of_simulation
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'common.run' (id=54) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=run state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=run state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=run state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=run state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=common
+# UVM_ERROR base_test.sv(44) @ 0: uvm_test_top [RUN] 5
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'uvm' (id=84) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched' (id=86) Scheduled from phase uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched' (id=86) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched' (id=86) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_reset' (id=89) Scheduled from phase uvm.uvm_sched
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_reset' (id=89) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_reset state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_reset state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_reset state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_reset state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1439) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_reset' (id=89) No objections raised, skipping phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1474) @ 0: reporter [PH/TRC/TO_WAIT] Phase 'common.run' (id=54) STARTING PHASE TIMEOUT WATCHDOG (timeout ==        9200000000000)
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1451) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.pre_reset' (id=89) PHASE READY TO END
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1454) @ 0: reporter [PH_READY_TO_END_CB] Phase 'uvm.uvm_sched.pre_reset' (id=89) CALLING READY_TO_END CB
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_reset state=UVM_PHASE_READY_TO_END comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_reset state=UVM_PHASE_READY_TO_END comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 0: reporter [PH_END] Phase 'uvm.uvm_sched.pre_reset' (id=89) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_reset state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_reset state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_reset' (id=89) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.reset' (id=100) Scheduled from phase uvm.uvm_sched.pre_reset
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.reset' (id=100) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=reset state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=reset state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=reset state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=reset state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1439) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.reset' (id=100) No objections raised, skipping phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1451) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.reset' (id=100) PHASE READY TO END
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1454) @ 0: reporter [PH_READY_TO_END_CB] Phase 'uvm.uvm_sched.reset' (id=100) CALLING READY_TO_END CB
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=reset state=UVM_PHASE_READY_TO_END comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=reset state=UVM_PHASE_READY_TO_END comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 0: reporter [PH_END] Phase 'uvm.uvm_sched.reset' (id=100) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=reset state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=reset state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.reset' (id=100) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_reset' (id=111) Scheduled from phase uvm.uvm_sched.reset
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_reset' (id=111) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_reset state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_reset state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_reset state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_reset state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1439) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_reset' (id=111) No objections raised, skipping phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1451) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.post_reset' (id=111) PHASE READY TO END
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1454) @ 0: reporter [PH_READY_TO_END_CB] Phase 'uvm.uvm_sched.post_reset' (id=111) CALLING READY_TO_END CB
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_reset state=UVM_PHASE_READY_TO_END comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_reset state=UVM_PHASE_READY_TO_END comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 0: reporter [PH_END] Phase 'uvm.uvm_sched.post_reset' (id=111) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_reset state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_reset state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_reset' (id=111) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_configure' (id=122) Scheduled from phase uvm.uvm_sched.post_reset
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_configure' (id=122) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_configure state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_configure state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_configure state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_configure state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1439) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_configure' (id=122) No objections raised, skipping phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1451) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.pre_configure' (id=122) PHASE READY TO END
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1454) @ 0: reporter [PH_READY_TO_END_CB] Phase 'uvm.uvm_sched.pre_configure' (id=122) CALLING READY_TO_END CB
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_configure state=UVM_PHASE_READY_TO_END comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_configure state=UVM_PHASE_READY_TO_END comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 0: reporter [PH_END] Phase 'uvm.uvm_sched.pre_configure' (id=122) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_configure state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_configure state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_configure' (id=122) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.configure' (id=133) Scheduled from phase uvm.uvm_sched.pre_configure
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.configure' (id=133) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=configure state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=configure state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=configure state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=configure state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1439) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.configure' (id=133) No objections raised, skipping phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1451) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.configure' (id=133) PHASE READY TO END
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1454) @ 0: reporter [PH_READY_TO_END_CB] Phase 'uvm.uvm_sched.configure' (id=133) CALLING READY_TO_END CB
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=configure state=UVM_PHASE_READY_TO_END comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=configure state=UVM_PHASE_READY_TO_END comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 0: reporter [PH_END] Phase 'uvm.uvm_sched.configure' (id=133) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=configure state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=configure state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.configure' (id=133) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_configure' (id=144) Scheduled from phase uvm.uvm_sched.configure
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_configure' (id=144) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_configure state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_configure state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_configure state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_configure state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1439) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_configure' (id=144) No objections raised, skipping phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1451) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.post_configure' (id=144) PHASE READY TO END
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1454) @ 0: reporter [PH_READY_TO_END_CB] Phase 'uvm.uvm_sched.post_configure' (id=144) CALLING READY_TO_END CB
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_configure state=UVM_PHASE_READY_TO_END comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_configure state=UVM_PHASE_READY_TO_END comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 0: reporter [PH_END] Phase 'uvm.uvm_sched.post_configure' (id=144) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_configure state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_configure state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_configure' (id=144) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_main' (id=155) Scheduled from phase uvm.uvm_sched.post_configure
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_main' (id=155) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_main state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_main state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_main state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_main state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1439) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_main' (id=155) No objections raised, skipping phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1451) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.pre_main' (id=155) PHASE READY TO END
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1454) @ 0: reporter [PH_READY_TO_END_CB] Phase 'uvm.uvm_sched.pre_main' (id=155) CALLING READY_TO_END CB
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_main state=UVM_PHASE_READY_TO_END comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_main state=UVM_PHASE_READY_TO_END comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 0: reporter [PH_END] Phase 'uvm.uvm_sched.pre_main' (id=155) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_main state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_main state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_main' (id=155) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.main' (id=166) Scheduled from phase uvm.uvm_sched.pre_main
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.main' (id=166) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=main state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=main state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=main state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=main state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1439) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.main' (id=166) No objections raised, skipping phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1451) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.main' (id=166) PHASE READY TO END
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1454) @ 0: reporter [PH_READY_TO_END_CB] Phase 'uvm.uvm_sched.main' (id=166) CALLING READY_TO_END CB
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=main state=UVM_PHASE_READY_TO_END comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=main state=UVM_PHASE_READY_TO_END comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 0: reporter [PH_END] Phase 'uvm.uvm_sched.main' (id=166) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=main state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=main state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.main' (id=166) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_main' (id=177) Scheduled from phase uvm.uvm_sched.main
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_main' (id=177) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_main state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_main state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_main state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_main state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1439) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_main' (id=177) No objections raised, skipping phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1451) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.post_main' (id=177) PHASE READY TO END
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1454) @ 0: reporter [PH_READY_TO_END_CB] Phase 'uvm.uvm_sched.post_main' (id=177) CALLING READY_TO_END CB
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_main state=UVM_PHASE_READY_TO_END comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_main state=UVM_PHASE_READY_TO_END comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 0: reporter [PH_END] Phase 'uvm.uvm_sched.post_main' (id=177) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_main state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_main state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_main' (id=177) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_shutdown' (id=188) Scheduled from phase uvm.uvm_sched.post_main
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_shutdown' (id=188) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_shutdown state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_shutdown state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_shutdown state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_shutdown state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1439) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_shutdown' (id=188) No objections raised, skipping phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1451) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.pre_shutdown' (id=188) PHASE READY TO END
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1454) @ 0: reporter [PH_READY_TO_END_CB] Phase 'uvm.uvm_sched.pre_shutdown' (id=188) CALLING READY_TO_END CB
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_shutdown state=UVM_PHASE_READY_TO_END comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_shutdown state=UVM_PHASE_READY_TO_END comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 0: reporter [PH_END] Phase 'uvm.uvm_sched.pre_shutdown' (id=188) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_shutdown state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=pre_shutdown state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_shutdown' (id=188) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.shutdown' (id=199) Scheduled from phase uvm.uvm_sched.pre_shutdown
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.shutdown' (id=199) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=shutdown state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=shutdown state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=shutdown state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=shutdown state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1439) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.shutdown' (id=199) No objections raised, skipping phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1451) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.shutdown' (id=199) PHASE READY TO END
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1454) @ 0: reporter [PH_READY_TO_END_CB] Phase 'uvm.uvm_sched.shutdown' (id=199) CALLING READY_TO_END CB
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=shutdown state=UVM_PHASE_READY_TO_END comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=shutdown state=UVM_PHASE_READY_TO_END comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 0: reporter [PH_END] Phase 'uvm.uvm_sched.shutdown' (id=199) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=shutdown state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=shutdown state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 0: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.shutdown' (id=199) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 0: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_shutdown' (id=210) Scheduled from phase uvm.uvm_sched.shutdown
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 0: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_shutdown' (id=210) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_shutdown state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_shutdown state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_shutdown state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 0: reporter [PH_TRACE] topdown-phase phase=post_shutdown state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1439) @ 0: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_shutdown' (id=210) No objections raised, skipping phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_objection.svh(1246) @ 500: reporter [TEST_DONE] All end-of-test objections have been dropped. Calling stop tasks
+# UVM_INFO c:/uvm-1.2/src/base/uvm_objection.svh(1270) @ 500: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1436) @ 500: reporter [PH/TRC/EXE/ALLDROP] Phase 'common.run' (id=54) PHASE EXIT ALL_DROPPED
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1451) @ 500: reporter [PH_READY_TO_END] Phase 'common.run' (id=54) PHASE READY TO END
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1454) @ 500: reporter [PH_READY_TO_END_CB] Phase 'common.run' (id=54) CALLING READY_TO_END CB
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 500: reporter [PH_TRACE] topdown-phase phase=run state=UVM_PHASE_READY_TO_END comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 500: reporter [PH_TRACE] topdown-phase phase=run state=UVM_PHASE_READY_TO_END comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1451) @ 500: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.post_shutdown' (id=210) PHASE READY TO END
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1454) @ 500: reporter [PH_READY_TO_END_CB] Phase 'uvm.uvm_sched.post_shutdown' (id=210) CALLING READY_TO_END CB
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 500: reporter [PH_TRACE] topdown-phase phase=post_shutdown state=UVM_PHASE_READY_TO_END comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 500: reporter [PH_TRACE] topdown-phase phase=post_shutdown state=UVM_PHASE_READY_TO_END comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 500: reporter [PH_END] Phase 'uvm.uvm_sched.post_shutdown' (id=210) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 500: reporter [PH_TRACE] topdown-phase phase=post_shutdown state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 500: reporter [PH_TRACE] topdown-phase phase=post_shutdown state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=uvm
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 500: reporter [PH_END] Phase 'common.run' (id=54) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 500: reporter [PH_TRACE] topdown-phase phase=run state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_task_phase.svh(98) @ 500: reporter [PH_TRACE] topdown-phase phase=run state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 500: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_shutdown' (id=210) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 500: reporter [PH/TRC/DONE] Phase 'common.run' (id=54) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 500: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched_end' (id=87) Scheduled from phase uvm.uvm_sched.post_shutdown
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 500: reporter [PH/TRC/SCHEDULED] Phase 'common.extract' (id=65) Scheduled from phase common.run
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 500: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched_end' (id=87) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 500: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched_end' (id=87) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 500: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_end' (id=85) Scheduled from phase uvm.uvm_sched_end
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 500: reporter [PH/TRC/STRT] Phase 'uvm.uvm_end' (id=85) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 500: reporter [PH/TRC/DONE] Phase 'uvm.uvm_end' (id=85) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 500: reporter [PH/TRC/STRT] Phase 'common.extract' (id=65) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=extract state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=extract state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=extract state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_ERROR base_test.sv(26) @ 500: uvm_test_top [extract] 6
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=extract state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1793) @ 500: reporter [PH/TRC/WAIT_PRED_OF_SUCC] Phase 'common.extract' (id=65) *** No pred to succ other than myself, so ending phase ***
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 500: reporter [PH_END] Phase 'common.extract' (id=65) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=extract state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=extract state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 500: reporter [PH/TRC/DONE] Phase 'common.extract' (id=65) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 500: reporter [PH/TRC/SCHEDULED] Phase 'common.check' (id=70) Scheduled from phase common.extract
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 500: reporter [PH/TRC/STRT] Phase 'common.check' (id=70) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=check state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=check state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=check state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_ERROR base_test.sv(36) @ 500: uvm_test_top [check] 7
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=check state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1793) @ 500: reporter [PH/TRC/WAIT_PRED_OF_SUCC] Phase 'common.check' (id=70) *** No pred to succ other than myself, so ending phase ***
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 500: reporter [PH_END] Phase 'common.check' (id=70) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=check state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=check state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 500: reporter [PH/TRC/DONE] Phase 'common.check' (id=70) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 500: reporter [PH/TRC/SCHEDULED] Phase 'common.report' (id=75) Scheduled from phase common.check
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 500: reporter [PH/TRC/STRT] Phase 'common.report' (id=75) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=report state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=report state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=report state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_ERROR base_test.sv(31) @ 500: uvm_test_top [report] 8
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=report state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1793) @ 500: reporter [PH/TRC/WAIT_PRED_OF_SUCC] Phase 'common.report' (id=75) *** No pred to succ other than myself, so ending phase ***
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 500: reporter [PH_END] Phase 'common.report' (id=75) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=report state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_bottomup_phase.svh(65) @ 500: reporter [PH_TRACE] bottomup-phase phase=report state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 500: reporter [PH/TRC/DONE] Phase 'common.report' (id=75) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 500: reporter [PH/TRC/SCHEDULED] Phase 'common.final' (id=80) Scheduled from phase common.report
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 500: reporter [PH/TRC/STRT] Phase 'common.final' (id=80) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_topdown_phase.svh(60) @ 500: reporter [PH_TRACE] topdown-phase phase=final state=UVM_PHASE_STARTED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_topdown_phase.svh(60) @ 500: reporter [PH_TRACE] topdown-phase phase=final state=UVM_PHASE_STARTED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_topdown_phase.svh(60) @ 500: reporter [PH_TRACE] topdown-phase phase=final state=UVM_PHASE_EXECUTING comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_topdown_phase.svh(60) @ 500: reporter [PH_TRACE] topdown-phase phase=final state=UVM_PHASE_EXECUTING comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_ERROR base_test.sv(40) @ 500: uvm_test_top [FINAL] Final phase executed
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1793) @ 500: reporter [PH/TRC/WAIT_PRED_OF_SUCC] Phase 'common.final' (id=80) *** No pred to succ other than myself, so ending phase ***
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1581) @ 500: reporter [PH_END] Phase 'common.final' (id=80) ENDING PHASE
+# UVM_INFO c:/uvm-1.2/src/base/uvm_topdown_phase.svh(60) @ 500: reporter [PH_TRACE] topdown-phase phase=final state=UVM_PHASE_ENDED comp= comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_topdown_phase.svh(60) @ 500: reporter [PH_TRACE] topdown-phase phase=final state=UVM_PHASE_ENDED comp=uvm_test_top comp.domain=uvm phase.domain=common
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 500: reporter [PH/TRC/DONE] Phase 'common.final' (id=80) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1655) @ 500: reporter [PH/TRC/SCHEDULED] Phase 'common.common_end' (id=32) Scheduled from phase common.final
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1345) @ 500: reporter [PH/TRC/STRT] Phase 'common.common_end' (id=32) Starting phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_phase.svh(1620) @ 500: reporter [PH/TRC/DONE] Phase 'common.common_end' (id=32) Completed phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_report_server.svh(847) @ 500: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  332
+# UVM_WARNING :    0
+# UVM_ERROR :    5
+# UVM_FATAL :    0
+# ** Report counts by id
+# [FINAL]     1
+# [PH/TRC/ADD_PH]    23
+# [PH/TRC/DONE]    27
+# [PH/TRC/EXE/ALLDROP]     1
+# [PH/TRC/SCHEDULED]    26
+# [PH/TRC/SKIP]    12
+# [PH/TRC/STRT]    27
+# [PH/TRC/TO_WAIT]     1
+# [PH/TRC/WAIT_PRED_OF_SUCC]     8
+# [PH_END]    21
+# [PH_READY_TO_END]    13
+# [PH_READY_TO_END_CB]    13
+# [PH_TRACE]   152
+# [RNTST]     1
+# [RUN]     1
+# [TEST_DONE]     2
+# [UVM/RELNOTES]     1
+# [build]     1
+# [check]     1
+# [connect]     1
+# [end_of_elaboration]     1
+# [extract]     1
+# [report]     1
+# [start_of_simulation]     1
+# 
+# ** Note: $finish    : c:/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 500 ns  Iteration: 67  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at c:/uvm-1.2/src/base/uvm_root.svh line 517
+quit -sim
+# End time: 11:46:35 on Dec 20,2026, Elapsed time: 0:03:41
+# Errors: 0, Warnings: 1
+cd {C:\Users\vamsi\OneDrive\Desktop\VLSI\UVM\CONCEPTS\COMMAND LINE PROCESSOR\UVM_OBJECTION_PHASE}
+do ru
+# Cannot open macro file: ru
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 11:46:46 on Dec 20,2026
+# vlog -reportprogress 300 tb.sv "+incdir+c:/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# ** Error: (vlog-13069) ** while parsing file included at tb.sv(4)
+# ** at base_test.sv(21): near "#": syntax error, unexpected '#', expecting ';'.
+# ** Error: (vlog-13069) ** while parsing file included at tb.sv(4)
+# ** at base_test.sv(25): near "#": syntax error, unexpected '#', expecting ';'.
+# End time: 11:46:47 on Dec 20,2026, Elapsed time: 0:00:01
+# Errors: 2, Warnings: 0
+# ** Error: C:/questasim64_10.7c/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_10.7c/win64/vlog failed.
+#     while executing
+# "vlog tb.sv +incdir+c:/uvm-1.2/src"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 11:47:10 on Dec 20,2026
+# vlog -reportprogress 300 tb.sv "+incdir+c:/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package tb_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 11:47:11 on Dec 20,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
