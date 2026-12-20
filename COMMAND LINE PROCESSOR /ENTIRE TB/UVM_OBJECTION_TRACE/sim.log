@@ -1,0 +1,856 @@
+# End time: 11:49:17 on Dec 20,2026, Elapsed time: 0:02:06
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -l sim.log -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi "+UVM_TESTNAME=start_seq" "+UVM_OBJECTION_PHASE" "+UVM_TIMEOUT=1000" 
+# Start time: 11:49:18 on Dec 20,2026
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_17920\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_OBJECTION_PHASE/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_OBJECTION_PHASE/work.tb_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_OBJECTION_PHASE/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.tb_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_17920\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_17920\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO c:/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test start_seq...
+# UVM_INFO @ 0: reporter [TIMOUTSET] '+UVM_TIMEOUT=1000' provided on the command line is being applied.
+# UVM_INFO base_test.sv(15) @ 0: uvm_test_top [ID] start_seq
+# objection phase 1
+# objection phase2
+# UVM_INFO c:/uvm-1.2/src/base/uvm_objection.svh(1270) @ 300: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_report_server.svh(847) @ 300: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    5
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [ID]     1
+# [RNTST]     1
+# [TEST_DONE]     1
+# [TIMOUTSET]     1
+# [UVM/RELNOTES]     1
+# 
+# ** Note: $finish    : c:/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 300 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at c:/uvm-1.2/src/base/uvm_root.svh line 517
+quit -sim
+# End time: 11:56:54 on Dec 20,2026, Elapsed time: 0:07:36
+# Errors: 0, Warnings: 1
+cd {C:\Users\vamsi\OneDrive\Desktop\VLSI\UVM\CONCEPTS\COMMAND LINE PROCESSOR\UVM_ESOURCE_DB_TRACE}
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 11:57:10 on Dec 20,2026
+# vlog -reportprogress 300 tb.sv "+incdir+c:/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package tb_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 11:57:12 on Dec 20,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+# vsim -novopt -suppress 12110 top -l sim.log -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi "+UVM_TESTNAME=start_seq" "+UVM_RESOURCE_DB_PHASE" "+UVM_TIMEOUT=1000" 
+# Start time: 11:57:12 on Dec 20,2026
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_21156\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.tb_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.tb_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_21156\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_21156\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO c:/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test start_seq...
+# UVM_INFO @ 0: reporter [TIMOUTSET] '+UVM_TIMEOUT=1000' provided on the command line is being applied.
+# UVM_INFO base_test.sv(15) @ 0: uvm_test_top [ID] start_seq
+# objection phase 1
+# UVM_INFO c:/uvm-1.2/src/base/uvm_objection.svh(1270) @ 200: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_report_server.svh(847) @ 200: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    5
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [ID]     1
+# [RNTST]     1
+# [TEST_DONE]     1
+# [TIMOUTSET]     1
+# [UVM/RELNOTES]     1
+# 
+# ** Note: $finish    : c:/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 200 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at c:/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 11:59:01 on Dec 20,2026
+# vlog -reportprogress 300 tb.sv "+incdir+c:/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package tb_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 11:59:02 on Dec 20,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 11:59:12 on Dec 20,2026, Elapsed time: 0:02:00
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -l sim.log -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi "+UVM_TESTNAME=start_seq" "+UVM_RESOURCE_DB_PHASE" "+UVM_TIMEOUT=1000" 
+# Start time: 11:59:12 on Dec 20,2026
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_7640\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.tb_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.tb_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_7640\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_7640\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO c:/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test start_seq...
+# UVM_INFO @ 0: reporter [TIMOUTSET] '+UVM_TIMEOUT=1000' provided on the command line is being applied.
+# UVM_INFO base_test.sv(15) @ 0: uvm_test_top [ID] start_seq
+# objection phase 1
+# UVM_INFO c:/uvm-1.2/src/base/uvm_objection.svh(1270) @ 200: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_report_server.svh(847) @ 200: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    5
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [ID]     1
+# [RNTST]     1
+# [TEST_DONE]     1
+# [TIMOUTSET]     1
+# [UVM/RELNOTES]     1
+# 
+# ** Note: $finish    : c:/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 200 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at c:/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:01:21 on Dec 20,2026
+# vlog -reportprogress 300 tb.sv "+incdir+c:/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# ** Error: ** while parsing file included at tb.sv(4)
+# ** at env.sv(9):  Failed to find the name 'read_by_nmae' in scope 'uvm_resource_db' at c:/uvm-1.2/src/base/uvm_resource_db.svh(54).
+# End time: 12:01:22 on Dec 20,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+# ** Error: C:/questasim64_10.7c/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_10.7c/win64/vlog failed.
+#     while executing
+# "vlog tb.sv +incdir+c:/uvm-1.2/src"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:01:44 on Dec 20,2026
+# vlog -reportprogress 300 tb.sv "+incdir+c:/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package tb_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 12:01:45 on Dec 20,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 12:01:55 on Dec 20,2026, Elapsed time: 0:02:43
+# Errors: 4, Warnings: 1
+# vsim -novopt -suppress 12110 top -l sim.log -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi "+UVM_TESTNAME=start_seq" "+UVM_RESOURCE_DB_PHASE" "+UVM_TIMEOUT=1000" 
+# Start time: 12:01:55 on Dec 20,2026
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_6168\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.tb_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.tb_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_6168\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_6168\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO c:/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test start_seq...
+# UVM_INFO @ 0: reporter [TIMOUTSET] '+UVM_TIMEOUT=1000' provided on the command line is being applied.
+# UVM_INFO base_test.sv(17) @ 0: uvm_test_top [ID] start_seq
+# objection phase 1
+# UVM_INFO c:/uvm-1.2/src/base/uvm_objection.svh(1270) @ 200: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_report_server.svh(847) @ 200: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    5
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [ID]     1
+# [RNTST]     1
+# [TEST_DONE]     1
+# [TIMOUTSET]     1
+# [UVM/RELNOTES]     1
+# 
+# ** Note: $finish    : c:/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 200 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at c:/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:02:59 on Dec 20,2026
+# vlog -reportprogress 300 tb.sv "+incdir+c:/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package tb_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 12:03:00 on Dec 20,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 12:03:11 on Dec 20,2026, Elapsed time: 0:01:16
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -l sim.log -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi "+UVM_TESTNAME=start_seq" "+UVM_RESOURCE_DB_PHASE" "+UVM_TIMEOUT=1000" 
+# Start time: 12:03:11 on Dec 20,2026
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_26900\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.tb_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.tb_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_26900\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_26900\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO c:/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test start_seq...
+# UVM_INFO @ 0: reporter [TIMOUTSET] '+UVM_TIMEOUT=1000' provided on the command line is being applied.
+# UVM_INFO base_test.sv(8) @ 0: uvm_test_top [ID] base_test
+# UVM_INFO base_test.sv(18) @ 0: uvm_test_top [ID] start_seq
+# UVM_INFO env.sv(10) @ 0: uvm_test_top.e [COUNT] count=         10
+# objection phase 1
+# UVM_INFO c:/uvm-1.2/src/base/uvm_objection.svh(1270) @ 200: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_report_server.svh(847) @ 200: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [COUNT]     1
+# [ID]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [TIMOUTSET]     1
+# [UVM/RELNOTES]     1
+# 
+# ** Note: $finish    : c:/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 200 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at c:/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:04:07 on Dec 20,2026
+# vlog -reportprogress 300 tb.sv "+incdir+c:/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package tb_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 12:04:08 on Dec 20,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 12:04:18 on Dec 20,2026, Elapsed time: 0:01:07
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -l sim.log -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi "+UVM_TESTNAME=start_seq" "+UVM_RESOURCE_DB_PHASE" "+UVM_TIMEOUT=1000" 
+# Start time: 12:04:19 on Dec 20,2026
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_23696\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.tb_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.tb_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_23696\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_23696\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO c:/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test start_seq...
+# UVM_INFO @ 0: reporter [TIMOUTSET] '+UVM_TIMEOUT=1000' provided on the command line is being applied.
+# UVM_INFO base_test.sv(8) @ 0: uvm_test_top [ID] base_test
+# UVM_INFO base_test.sv(18) @ 0: uvm_test_top [ID] start_seq
+# UVM_INFO env.sv(9) @ 0: uvm_test_top.e [COUNT] count=0
+# objection phase 1
+# UVM_INFO c:/uvm-1.2/src/base/uvm_objection.svh(1270) @ 200: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_report_server.svh(847) @ 200: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [COUNT]     1
+# [ID]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [TIMOUTSET]     1
+# [UVM/RELNOTES]     1
+# 
+# ** Note: $finish    : c:/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 200 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at c:/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:05:18 on Dec 20,2026
+# vlog -reportprogress 300 tb.sv "+incdir+c:/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package tb_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 12:05:19 on Dec 20,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 12:05:28 on Dec 20,2026, Elapsed time: 0:01:09
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -l sim.log -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi "+UVM_TESTNAME=start_seq" "+UVM_RESOURCE_DB_PHASE" "+UVM_TIMEOUT=1000" 
+# Start time: 12:05:29 on Dec 20,2026
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_16316\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.tb_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.tb_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_16316\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_16316\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO c:/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test start_seq...
+# UVM_INFO @ 0: reporter [TIMOUTSET] '+UVM_TIMEOUT=1000' provided on the command line is being applied.
+# UVM_INFO base_test.sv(8) @ 0: uvm_test_top [ID] base_test
+# UVM_INFO base_test.sv(18) @ 0: uvm_test_top [ID] start_seq
+# UVM_INFO env.sv(10) @ 0: uvm_test_top.e [COUNT] count=10
+# objection phase 1
+# UVM_INFO c:/uvm-1.2/src/base/uvm_objection.svh(1270) @ 200: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_report_server.svh(847) @ 200: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [COUNT]     1
+# [ID]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [TIMOUTSET]     1
+# [UVM/RELNOTES]     1
+# 
+# ** Note: $finish    : c:/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 200 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at c:/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:07:21 on Dec 20,2026
+# vlog -reportprogress 300 tb.sv "+incdir+c:/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package tb_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 12:07:22 on Dec 20,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 12:07:34 on Dec 20,2026, Elapsed time: 0:02:05
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -l sim.log -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi "+UVM_TESTNAME=start_seq" "+UVM_TIMEOUT=1000" 
+# Start time: 12:07:34 on Dec 20,2026
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_3576\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.tb_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.tb_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_3576\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_3576\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO c:/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test start_seq...
+# UVM_INFO @ 0: reporter [TIMOUTSET] '+UVM_TIMEOUT=1000' provided on the command line is being applied.
+# UVM_INFO base_test.sv(8) @ 0: uvm_test_top [ID] base_test
+# UVM_INFO base_test.sv(18) @ 0: uvm_test_top [ID] start_seq
+# UVM_INFO env.sv(10) @ 0: uvm_test_top.e [COUNT] count=10
+# objection phase 1
+# UVM_INFO c:/uvm-1.2/src/base/uvm_objection.svh(1270) @ 200: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_report_server.svh(847) @ 200: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [COUNT]     1
+# [ID]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [TIMOUTSET]     1
+# [UVM/RELNOTES]     1
+# 
+# ** Note: $finish    : c:/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 200 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at c:/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:08:39 on Dec 20,2026
+# vlog -reportprogress 300 tb.sv "+incdir+c:/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package tb_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 12:08:40 on Dec 20,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 12:08:59 on Dec 20,2026, Elapsed time: 0:01:25
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -l sim.log -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi "+UVM_TESTNAME=start_seq" "+UVM_TIMEOUT=1000" 
+# Start time: 12:08:59 on Dec 20,2026
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_4260\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.tb_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.tb_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_4260\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_4260\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO c:/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test start_seq...
+# UVM_INFO @ 0: reporter [TIMOUTSET] '+UVM_TIMEOUT=1000' provided on the command line is being applied.
+# UVM_INFO base_test.sv(8) @ 0: uvm_test_top [ID] base_test
+# UVM_INFO base_test.sv(18) @ 0: uvm_test_top [ID] start_seq
+# UVM_INFO env.sv(10) @ 0: uvm_test_top.e [COUNT] count=10
+# objection phase 1
+# UVM_INFO c:/uvm-1.2/src/base/uvm_objection.svh(1270) @ 200: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_report_server.svh(847) @ 200: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [COUNT]     1
+# [ID]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [TIMOUTSET]     1
+# [UVM/RELNOTES]     1
+# 
+# ** Note: $finish    : c:/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 200 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at c:/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:09:57 on Dec 20,2026
+# vlog -reportprogress 300 tb.sv "+incdir+c:/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package tb_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 12:09:58 on Dec 20,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 12:10:08 on Dec 20,2026, Elapsed time: 0:01:09
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -l sim.log -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi "+UVM_TESTNAME=start_seq" "+UVM_TIMEOUT=1000" 
+# Start time: 12:10:08 on Dec 20,2026
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_8132\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.tb_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/vamsi/OneDrive/Desktop/VLSI/UVM/CONCEPTS/COMMAND LINE PROCESSOR/UVM_ESOURCE_DB_TRACE/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.tb_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_8132\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/vamsi/AppData/Local/Temp\vamsi@LAPTOP-4M1ERDDK_dpi_8132\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO c:/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test start_seq...
+# UVM_INFO @ 0: reporter [TIMOUTSET] '+UVM_TIMEOUT=1000' provided on the command line is being applied.
+# UVM_INFO base_test.sv(8) @ 0: uvm_test_top [ID] base_test
+# UVM_INFO base_test.sv(18) @ 0: uvm_test_top [ID] start_seq
+# UVM_INFO env.sv(10) @ 0: uvm_test_top.e [COUNT] count=10
+# objection phase 1
+# UVM_INFO c:/uvm-1.2/src/base/uvm_objection.svh(1270) @ 200: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO c:/uvm-1.2/src/base/uvm_report_server.svh(847) @ 200: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [COUNT]     1
+# [ID]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [TIMOUTSET]     1
+# [UVM/RELNOTES]     1
+# 
+# ** Note: $finish    : c:/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 200 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at c:/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:11:04 on Dec 20,2026
+# vlog -reportprogress 300 tb.sv "+incdir+c:/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package tb_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 12:11:06 on Dec 20,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
